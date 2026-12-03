@@ -1285,6 +1285,37 @@ main{width:min(100% - 28px,var(--content))!important;max-width:var(--content)!im
 .weather-card.day-weather .weather-refresh{
   flex-shrink:0;
 }
+
+/* v4.30：行前總清單核取方塊加強顯示，避免被舊版 .todo-check 隱藏樣式覆蓋 */
+#new-preflight-checklist .preflight-list li{
+  display:flex!important;align-items:flex-start!important;gap:12px!important;
+  padding:12px 10px!important;margin:5px 0!important;
+  border:1px solid #dce8dc!important;border-radius:10px!important;
+  background:#fbfdf9!important;font-size:15px!important;line-height:1.6!important;
+}
+#new-preflight-checklist .preflight-list .preflight-check{
+  position:static!important;display:block!important;visibility:visible!important;
+  opacity:1!important;appearance:auto!important;-webkit-appearance:checkbox!important;
+  flex:0 0 25px!important;width:25px!important;height:25px!important;
+  min-width:25px!important;margin:1px 0 0!important;
+  accent-color:#218b49!important;cursor:pointer!important;
+  transform:scale(1.12);transform-origin:top left;
+}
+#new-preflight-checklist .preflight-list li span{
+  flex:1!important;color:#34463a!important;font-size:15px!important;
+}
+#new-preflight-checklist .preflight-list .preflight-check:checked+span{
+  color:#87948a!important;text-decoration:line-through!important;
+}
+#new-preflight-checklist .preflight-lead:after{
+  content:"　☑ 請直接點每一項左側的大方框，完成後會更新進度。";
+  display:block;margin-top:9px;padding:9px 12px;border-radius:9px;
+  background:#e8f4e9;color:#176b37;font-size:13px;font-weight:800;
+}
+#new-preflight-checklist .preflight-progress{
+  background:#e5f2e7!important;color:#176b37!important;
+  font-weight:800!important;padding:8px 13px!important;border-radius:999px!important;
+}
 </style>
 <section class="strawberry-wishlist" id="souvenir-strawberry">
 <div class="souvenir-guide-heading"><div><span class="souvenir-guide-kicker">STRAWBERRY · SEASONAL SHOPPING GUIDE</span><h3>日本草莓品種購物指南</h3><p>冬季草莓選購參考｜左右滑動查看 9 張圖卡</p></div><span class="souvenir-guide-count">9 張參考圖</span></div>
